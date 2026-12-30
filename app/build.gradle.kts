@@ -7,7 +7,9 @@ plugins {
 android {
     namespace = "top.expli.bluetoothtester"
     compileSdk {
-        version = release(37)
+        version = release(37) {
+            minorApiLevel = 1
+        }
     }
 
     val versionNameOverride =
